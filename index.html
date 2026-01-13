@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>NovaTech — Digital Universe</title>
+  <meta name="description" content="NovaTech: A cinematic, experimental digital universe. Digital Marketing, Graphic Design, MERN Web Development."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css"/>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            nv: {
+              bg: '#090c12',
+              ink: '#0a0f18',
+              cyan: '#22D3EE',
+              purple: '#8B5CF6',
+              blue: '#38BDF8',
+              dim: '#9aa6b2',
+              line: 'rgba(255,255,255,0.12)',
+              card: 'rgba(255,255,255,0.06)',
+            }
+          },
+          boxShadow: {
+            soft: '0 16px 48px rgba(0,0,0,.35)',
+            glow: '0 18px 60px rgba(56,189,248,.25), 0 10px 34px rgba(139,92,246,.25)'
+          },
+          backgroundImage: {
+            mesh: 'radial-gradient(1200px 800px at 10% 10%, rgba(34,211,238,.16), transparent 60%), radial-gradient(900px 600px at 90% 25%, rgba(139,92,246,.14), transparent 60%), radial-gradient(800px 600px at 20% 90%, rgba(56,189,248,.12), transparent 60%)'
+          },
+          borderRadius: {
+            bubble: '36px',
+            pill: '999px'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="antialiased bg-nv-bg text-white relative">
+  <!-- cosmic noise overlay -->
+  <div class="noise fixed inset-0 pointer-events-none z-[1] opacity-[.05]"></div>
+
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 right-0 z-40">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mt-5 flex items-center justify-between rounded-bubble border border-nv-line/30 bg-nv-card/30 backdrop-blur-xl px-4 py-3 shadow-soft">
+        <a href="#home" class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-full grid place-items-center bg-white/10 border border-white/20">
+            <span class="font-bold text-nv-cyan">N</span>
+          </div>
+          <span class="font-bold tracking-wide">NovaTech</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6 text-sm">
+          <a class="hover:text-nv-cyan" href="#intro">Intro</a>
+          <a class="hover:text-nv-cyan" href="#manifesto">Manifesto</a>
+          <a class="hover:text-nv-cyan" href="#services">Services</a>
+          <a class="hover:text-nv-cyan" href="#team">Team</a>
+          <a class="hover:text-nv-cyan" href="#journey">Process</a>
+          <a class="hover:text-nv-cyan" href="#stack">Tech</a>
+          <a class="hover:text-nv-cyan" href="#why">Why</a>
+          <a class="hover:text-nv-cyan" href="#reviews">Reviews</a>
+          <a class="hover:text-nv-cyan" href="#map">Map</a>
+          <a class="hover:text-nv-cyan" href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home" class="relative z-10">
+    <!-- 1️⃣ IMMERSIVE INTRO EXPERIENCE -->
+    <section id="intro" class="min-h-screen relative overflow-hidden">
+      <!-- moving background mesh -->
+      <div class="absolute inset-0 -z-10 bg-mesh"></div>
+
+      <!-- parallax stars -->
+      <div id="stars" class="absolute inset-0 -z-10"></div>
+
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-[100svh] grid place-items-center">
+        <div class="w-full text-center">
+          <!-- 3D assemble logo -->
+          <div id="logoWrap" class="relative inline-block perspective">
+            <div id="logo3d" class="transform-style-3d inline-block will-change-transform">
+              <span class="inline-block text-6xl sm:text-7xl lg:text-8xl font-[Space Grotesk] font-extrabold tracking-tight neon-gradient clip-text">N</span>
+              <span class="inline-block text-6xl sm:text-7xl lg:text-8xl font-[Space Grotesk] font-extrabold tracking-tight text-white/90">ova</span>
+              <span class="inline-block text-6xl sm:text-7xl lg:text-8xl font-[Space Grotesk] font-extrabold tracking-tight neon-gradient clip-text">T</span>
+              <span class="inline-block text-6xl sm:text-7xl lg:text-8xl font-[Space Grotesk] font-extrabold tracking-tight text-white/90">ech</span>
+            </div>
+          </div>
+
+          <p class="mt-6 max-w-2xl mx-auto text-nv-dim">We assemble digital universes where brands feel inevitable.</p>
+
+          <div class="mt-8 flex items-center justify-center gap-4">
+            <a href="#manifesto" class="px-6 py-3 rounded-bubble border border-nv-line/60 bg-nv-card/40 text-sm hover:ring-1 hover:ring-nv-cyan transition">Enter the Universe</a>
+            <a href="#services" class="px-6 py-3 rounded-bubble bg-gradient-to-r from-nv-cyan via-nv-purple to-nv-blue text-sm text-black font-semibold shadow-glow">What We Do</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- mouse parallax layers -->
+      <div id="parallaxLayer1" class="absolute -top-16 -left-24 w-[30vmax] h-[30vmax] rounded-full bg-nv-purple/20 blur-3xl"></div>
+      <div id="parallaxLayer2" class="absolute -bottom-20 -right-24 w-[35vmax] h-[35vmax] rounded-full bg-nv-cyan/20 blur-3xl"></div>
+    </section>
+
+    <!-- 2️⃣ SCROLL-PINNED BRAND MANIFESTO -->
+    <section id="manifesto" class="relative">
+      <div class="sticky top-0 min-h-screen grid place-items-center overflow-hidden">
+        <div class="mx-auto max-w-5xl px-6">
+          <div class="space-y-6 text-center">
+            <h2 class="text-4xl sm:text-5xl lg:text-6xl font-display font-semibold tracking-tight">Manifesto</h2>
+
+            <p class="m-line text-xl sm:text-2xl text-nv-dim" data-anim="split-rotate">We design for the edges—because edges define the shape.</p>
+            <p class="m-line text-xl sm:text-2xl text-nv-dim" data-anim="scale-flicker">Every pixel moves with intention. Motion is meaning, not decor.</p>
+            <p class="m-line text-xl sm:text-2xl text-nv-dim" data-anim="glitch-slice">We prototype futures faster than trends can name them.</p>
+            <p class="m-line text-xl sm:text-2xl text-nv-dim" data-anim="write-laser">NovaTech is not an agency. It’s a gravitational field.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3️⃣ SERVICES AS DIGITAL EXPERIENCES -->
+    <section id="services" class="relative py-20">
+      <div class="absolute inset-0 -z-10">
+        <div class="absolute left-8 top-10 w-48 h-48 rounded-full bg-nv-blue/20 blur-3xl"></div>
+        <div class="absolute right-8 bottom-10 w-64 h-64 rounded-full bg-nv-purple/20 blur-3xl"></div>
+      </div>
+
+      <div class="mx-auto max-w-7xl px-6">
+        <h3 class="text-3xl sm:text-4xl font-display font-semibold mb-10">Services</h3>
+
+        <!-- Digital Marketing — radial burst & counter -->
+        <article class="grid lg:grid-cols-2 gap-8 items-center mb-16">
+          <div class="relative service-card glass border border-nv-line/50 rounded-3xl p-6 shadow-soft overflow-hidden">
+            <div class="absolute inset-0 pointer-events-none">
+              <div class="radial-burst"></div>
+            </div>
+            <h4 class="text-2xl font-semibold">Digital Marketing</h4>
+            <p class="text-nv-dim mt-2">Campaigns that self‑propel. We choreograph relevance at scale.</p>
+            <div class="mt-6 flex gap-6 text-sm">
+              <div><div class="text-3xl font-bold" data-counter="320">0</div><div class="text-nv-dim">Campaigns</div></div>
+              <div><div class="text-3xl font-bold" data-counter="87">0</div><div class="text-nv-dim">Markets</div></div>
+              <div><div class="text-3xl font-bold" data-counter="1200">0</div><div class="text-nv-dim">Assets</div></div>
+            </div>
+          </div>
+
+          <!-- Graphic Design — split gallery -->
+          <div class="grid grid-cols-3 gap-3 aspect-[16/9]">
+            <img class="rounded-2xl object-cover hover:rotate-1 hover:scale-[1.02] transition" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop" alt="">
+            <img class="rounded-2xl object-cover hover:-rotate-1 hover:scale-[1.02] transition" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=1200&auto=format&fit=crop" alt="">
+            <img class="rounded-2xl object-cover hover:rotate-2 hover:scale-[1.02] transition" src="https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1200&auto=format&fit=crop" alt="">
+          </div>
+        </article>
+
+        <!-- Graphic Design — typographic morph -->
+        <article class="grid lg:grid-cols-2 gap-8 items-center mb-16">
+          <div class="order-2 lg:order-1">
+            <div class="glass border border-nv-line/50 rounded-3xl p-6">
+              <h4 class="text-2xl font-semibold">Graphic Design</h4>
+              <p class="text-nv-dim mt-2">Letters that breathe. Grids that rebel. Posters that sing.</p>
+              <div class="mt-6 font-[Space Grotesk]">
+                <div class="gd-line text-5xl font-extrabold neon-gradient clip-text">FUTURE</div>
+                <div class="gd-line text-5xl font-extrabold text-white/70">IS</div>
+                <div class="gd-line text-5xl font-extrabold neon-gradient clip-text">LEGIBLE</div>
+              </div>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2">
+            <div class="rounded-3xl overflow-hidden shadow-soft">
+              <img class="object-cover w-full h-full" src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=1600&auto=format&fit=crop" alt="">
+            </div>
+          </div>
+        </article>
+
+        <!-- MERN Dev — code slab with depth -->
+        <article class="grid lg:grid-cols-2 gap-8 items-center">
+          <div class="glass border border-nv-line/50 rounded-3xl p-6">
+            <h4 class="text-2xl font-semibold">Full Stack Web Development (MERN)</h4>
+            <p class="text-nv-dim mt-2">Interfaces that feel inevitable. Systems that scale on instinct.</p>
+            <div class="code-slab mt-6 rounded-2xl p-4 bg-black/40 border border-white/10">
+<pre class="text-xs sm:text-sm leading-6"><code>// NovaTech MERN booster
+const boot = async () =&gt; {
+  const story = await import('universe/story');
+  const ui = await import('motion/interface');
+  return story.combine(ui).ignite();
+};</code></pre>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="floating-cubes" aria-hidden="true">
+              <div class="cube c1"></div>
+              <div class="cube c2"></div>
+              <div class="cube c3"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4️⃣ 3D TEAM (Cursor Tilt) -->
+    <section id="team" class="py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <h3 class="text-3xl sm:text-4xl font-display font-semibold mb-10">We work as a team</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- three floating 3D glass cards -->
+          <article class="tilt-card glass border border-nv-line/60 rounded-3xl p-6 shadow-glow">
+            <div class="text-2xl mb-3">🧠</div>
+            <div class="font-semibold">Astra • Strategy</div>
+            <p class="text-nv-dim text-sm mt-2">Reads the future and sets the path.</p>
+            <button class="mt-4 px-4 py-2 rounded-bubble border border-nv-line hover:ring-1 hover:ring-nv-purple">Signal</button>
+          </article>
+
+          <article class="tilt-card glass border border-nv-line/60 rounded-3xl p-6 shadow-glow">
+            <div class="text-2xl mb-3">🎨</div>
+            <div class="font-semibold">Pixel • Design</div>
+            <p class="text-nv-dim text-sm mt-2">Sees motion where others see stillness.</p>
+            <button class="mt-4 px-4 py-2 rounded-bubble border border-nv-line hover:ring-1 hover:ring-nv-cyan">Wave</button>
+          </article>
+
+          <article class="tilt-card glass border border-nv-line/60 rounded-3xl p-6 shadow-glow">
+            <div class="text-2xl mb-3">🧩</div>
+            <div class="font-semibold">Stack • Dev</div>
+            <p class="text-nv-dim text-sm mt-2">Writes code like choreography.</p>
+            <button class="mt-4 px-4 py-2 rounded-bubble border border-nv-line hover:ring-1 hover:ring-nv-blue">Sync</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5️⃣ SCROLL VERTICAL → HORIZONTAL (PINNED) -->
+    <section id="journey" class="relative">
+      <div class="pin-wrap sticky top-0 h-screen overflow-hidden">
+        <div class="h-full grid grid-rows-[auto_1fr_auto]">
+          <div class="mx-auto max-w-7xl px-6 w-full">
+            <div class="flex items-center justify-between pt-8">
+              <h3 class="text-3xl sm:text-4xl font-display font-semibold">NovaTech Process</h3>
+              <div class="text-xs text-nv-dim">Scroll →</div>
+            </div>
+          </div>
+
+          <!-- horizontal track -->
+          <div class="relative h-full">
+            <div id="hTrack" class="absolute top-1/2 -translate-y-1/2 will-change-transform">
+              <div class="flex items-stretch gap-8 px-6">
+                <!-- Oversized horizontal cards -->
+                <article class="h-card glass">
+                  <div class="h-card-inner">
+                    <h4 class="h-title">Discover</h4>
+                    <p class="h-text">We map gravity wells: users, needs, edges.</p>
+                  </div>
+                </article>
+                <article class="h-card glass">
+                  <div class="h-card-inner">
+                    <h4 class="h-title">Design</h4>
+                    <p class="h-text">Motion speaks. We design interactions that tell the story.</p>
+                  </div>
+                </article>
+                <article class="h-card glass">
+                  <div class="h-card-inner">
+                    <h4 class="h-title">Build</h4>
+                    <p class="h-text">MERN, edge rendering, resilient systems, zero dead ends.</p>
+                  </div>
+                </article>
+                <article class="h-card glass">
+                  <div class="h-card-inner">
+                    <h4 class="h-title">Scale</h4>
+                    <p class="h-text">Automate and observe. Learn faster. Grow further.</p>
+                  </div>
+                </article>
+                <article class="h-card glass">
+                  <div class="h-card-inner">
+                    <h4 class="h-title">Evolve</h4>
+                    <p class="h-text">Ship updates like pulses. Never static; always becoming.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- progress -->
+          <div class="mx-auto max-w-7xl px-6 pb-6 w-full">
+            <div class="flex items-center gap-3">
+              <div class="flex-1 h-1 bg-white/10 rounded-full overflow-hidden">
+                <div id="hProg" class="h-full w-0 bg-gradient-to-r from-nv-cyan via-nv-purple to-nv-blue"></div>
+              </div>
+              <div id="hPct" class="text-xs text-nv-dim w-12 text-right">0%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- spacer to allow scroll -->
+      <div id="hSpacer" class="h-[450vh]"></div>
+    </section>
+
+    <!-- 6️⃣ INTERACTIVE TECH STACK (3D orbiting icons) -->
+    <section id="stack" class="py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <h3 class="text-3xl sm:text-4xl font-display font-semibold mb-10">Tech Stack</h3>
+        <div class="relative grid place-items-center min-h-[50vh]">
+          <div id="orbitWrap" class="relative w-[420px] h-[420px]">
+            <div class="orbit o1"></div>
+            <div class="orbit o2"></div>
+            <div class="orbit o3"></div>
+
+            <div class="planet center">NT</div>
+            <button class="sat s1" data-tip="MongoDB">🟢</button>
+            <button class="sat s2" data-tip="Express">⚪</button>
+            <button class="sat s3" data-tip="React">🔵</button>
+            <button class="sat s4" data-tip="Node.js">🟩</button>
+            <button class="sat s5" data-tip="Tailwind">💠</button>
+            <button class="sat s6" data-tip="Vite">⚡</button>
+          </div>
+          <div id="tip" class="pointer-events-none absolute -translate-x-1/2 -translate-y-full text-xs rounded-bubble border border-nv-line bg-nv-card/70 backdrop-blur px-2 py-1 opacity-0 transition">tip</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7️⃣ WHY NOVATECH -->
+    <section id="why" class="py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <h3 class="text-3xl sm:text-4xl font-display font-semibold mb-10">Why NovaTech</h3>
+        <div class="grid lg:grid-cols-3 gap-6">
+          <article class="why-card glass border rounded-3xl p-6">
+            <div class="text-2xl mb-3">🧬</div>
+            <div class="font-semibold">Experimental by Default</div>
+            <p class="text-nv-dim text-sm mt-2">We don’t reuse patterns. Each project rewrites the playbook.</p>
+            <div class="mt-5 text-3xl font-extrabold" data-metric="96">0</div>
+            <div class="text-xs text-nv-dim">Projects pushing boundaries</div>
+          </article>
+
+          <article class="why-card glass border rounded-3xl p-6">
+            <div class="text-2xl mb-3">🛰️</div>
+            <div class="font-semibold">Motion as Story</div>
+            <p class="text-nv-dim text-sm mt-2">We design movement to communicate—not decorate.</p>
+            <div class="mt-5 text-3xl font-extrabold" data-metric="120">0</div>
+            <div class="text-xs text-nv-dim">Micro‑interactions shipped</div>
+          </article>
+
+          <article class="why-card glass border rounded-3xl p-6">
+            <div class="text-2xl mb-3">⚛️</div>
+            <div class="font-semibold">Systems + Souls</div>
+            <p class="text-nv-dim text-sm mt-2">Strong architecture meets human‑centered detail.</p>
+            <div class="mt-5 text-3xl font-extrabold" data-metric="34">0</div>
+            <div class="text-xs text-nv-dim">Ecosystems launched</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8️⃣ CLIENT REVIEWS — cinematic horizontal reel + form -->
+    <section id="reviews" class="py-20 bg-[var(--ink)]">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex items-center justify-between mb-8">
+          <h3 class="text-3xl sm:text-4xl font-display font-semibold">Client Reviews</h3>
+          <div class="text-xs text-nv-dim">LocalStorage‑powered</div>
+        </div>
+
+        <div class="overflow-hidden rounded-3xl border border-nv-line">
+          <div id="reel" class="flex gap-6 px-6 py-6 will-change-transform">
+            <!-- cards injected -->
+          </div>
+        </div>
+
+        <form id="revForm" class="mt-8 glass border rounded-3xl p-6">
+          <div class="grid sm:grid-cols-3 gap-4">
+            <input id="rName" placeholder="Your name" class="rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none focus:ring-2 focus:ring-nv-cyan/30">
+            <select id="rStars" class="rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none">
+              <option>5</option><option>4</option><option>3</option><option>2</option><option>1</option>
+            </select>
+            <input id="rProj" placeholder="Project" class="rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none">
+          </div>
+          <textarea id="rMsg" rows="3" placeholder="Your feedback" class="w-full mt-3 rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none"></textarea>
+          <button class="mt-4 rounded-bubble px-5 py-3 bg-gradient-to-r from-nv-cyan via-nv-purple to-nv-blue text-black font-semibold shadow-glow">Submit Review</button>
+          <p id="rNote" class="text-xs text-nv-dim mt-2 hidden">Thanks — saved locally.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 9️⃣ MAP -->
+    <section id="map" class="py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <h3 class="text-3xl sm:text-4xl font-display font-semibold mb-8">Location</h3>
+        <div class="relative rounded-3xl overflow-hidden border border-nv-line/60">
+          <div class="h-[360px] w-full bg-[radial-gradient(circle_at_30%_20%,rgba(34,211,238,.15),transparent_40%),radial-gradient(circle_at_70%_60%,rgba(139,92,246,.15),transparent_40%),linear-gradient(180deg,#0a0f18,#090c12)]"></div>
+          <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+            <div class="w-4 h-4 rounded-full bg-nv-cyan shadow-glow relative">
+              <span class="absolute inset-0 rounded-full map-pulse"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔟 CONTACT -->
+    <section id="contact" class="py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <h3 class="text-3xl sm:text-4xl font-display font-semibold mb-10">Contact NovaTech</h3>
+        <form id="contactForm" class="glass border rounded-3xl p-6 relative overflow-hidden">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="relative">
+              <input id="cName" class="peer w-full rounded-2xl bg-white/5 border border-white/15 px-4 pt-6 pb-2 outline-none focus:ring-2 focus:ring-nv-cyan/30" placeholder=" " required>
+              <label class="pointer-events-none absolute left-4 top-2 text-xs text-white/70 transition-all peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">Name</label>
+            </div>
+            <div class="relative">
+              <input id="cEmail" type="email" class="peer w-full rounded-2xl bg-white/5 border border-white/15 px-4 pt-6 pb-2 outline-none focus:ring-2 focus:ring-nv-cyan/30" placeholder=" " required>
+              <label class="pointer-events-none absolute left-4 top-2 text-xs text-white/70 transition-all peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">Email</label>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-3 gap-4 mt-4">
+            <select id="cNeed" class="rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none">
+              <option>Digital Marketing</option><option>Graphic Design</option><option>Full Stack (MERN)</option>
+            </select>
+            <input id="cBudget" placeholder="Budget" class="rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none">
+            <input id="cTimeline" placeholder="Timeline" class="rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none">
+          </div>
+          <textarea id="cMsg" rows="4" class="mt-4 w-full rounded-2xl bg-white/5 border border-white/15 px-4 py-3 outline-none" placeholder="Tell us about your universe..."></textarea>
+          <button id="cBtn" class="mt-5 rounded-bubble px-5 py-3 energy-btn bg-gradient-to-r from-nv-cyan via-nv-purple to-nv-blue text-black font-semibold">Send Signal</button>
+          <p id="cSent" class="text-xs text-nv-dim mt-2 hidden">Signal sent (demo). We’ll reply across dimensions.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-10 border-t border-nv-line/40">
+    <div class="mx-auto max-w-7xl px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-nv-dim">© <span id="year"></span> NovaTech. Digital Universe.</div>
+      <div class="flex items-center gap-3">
+        <a href="#" class="h-9 w-9 rounded-full grid place-items-center border border-nv-line/50 bg-white/5 hover:shadow-glow">IG</a>
+        <a href="#" class="h-9 w-9 rounded-full grid place-items-center border border-nv-line/50 bg-white/5 hover:shadow-glow">X</a>
+        <a href="#" class="h-9 w-9 rounded-full grid place-items-center border border-nv-line/50 bg-white/5 hover:shadow-glow">YT</a>
+      </div>
+      <div class="text-sm text-nv-dim">Built to win awards.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
